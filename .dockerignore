@@ -1,0 +1,7 @@
+.venv/
+.env
+*.ipynb
+**/__pycache__/
+**/*.pyc
+whisper_models/
+Dockerfile

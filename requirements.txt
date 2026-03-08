@@ -1,0 +1,5 @@
+fastapi
+faster-whisper
+uvicorn
+python-multipart
+python-dotenv
